@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1846b61cdcfee994b84e73cdca85a4ce
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Ordering/CSR_Sign_Reception.prefab
+  uploadId: 1063712

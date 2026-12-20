@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f32b962dcd05ac946aa22a8433972823
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Kitchen/CSR_RiceCooker.prefab
+  uploadId: 1063712

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f1180738a154c1f418d8ed58d9a6a84e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Ordering/CSR_Stock_PaperBags.prefab
+  uploadId: 1063712

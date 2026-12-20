@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ea725cdafa791214183ee1f352610010
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Kitchen/CSR_Kitchen_Dishwasher.prefab
+  uploadId: 1063712

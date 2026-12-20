@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3dd0d90d695dce645b4ec06a02c0249e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Storage/CSR_Stock_SakuTray_Mixed.prefab
+  uploadId: 1063712

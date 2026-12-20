@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ba4242508a9fd0b47b4f724efcffb34e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Kitchen/CSR_Kitchen_OrderMonitor_Wall.prefab
+  uploadId: 1063712

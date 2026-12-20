@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: bef93f5088ea76e4f9fbc3171a7e80bd
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Architecture/CSR_Wall_LaneOpening_2m.prefab
+  uploadId: 1063712

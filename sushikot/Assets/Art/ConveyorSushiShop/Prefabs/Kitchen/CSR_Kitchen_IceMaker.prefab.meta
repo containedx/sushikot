@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0aa08657c73ee444baf06a792c95bf4e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Kitchen/CSR_Kitchen_IceMaker.prefab
+  uploadId: 1063712

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 50e5903eb3de05541b4bd11d798d47f6
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/PlateSets/CSR_PlateSet_Hamachi.prefab
+  uploadId: 1063712

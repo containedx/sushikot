@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d45c862618cb2624096fbfc91ec7ba46
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Conveyor/CSR_ExpressLane_1m.prefab
+  uploadId: 1063712

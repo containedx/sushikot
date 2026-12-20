@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f57a3018a26e9364aa72c709ee680480
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/StaffRoom/CSR_Staff_Table.prefab
+  uploadId: 1063712

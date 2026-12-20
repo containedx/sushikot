@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: bff760e2eb4adde4d9c1df94f039e4f4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Materials/CSR_LaneLED.mat
+  uploadId: 1063712

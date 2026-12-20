@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 38b959d7fe1bd6643b0dbae1fdaf0718
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/PlateSets/CSR_PlateSet_Unagi.prefab
+  uploadId: 1063712

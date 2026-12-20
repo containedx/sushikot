@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c1e44e42b0030a2409c64f0c69f272b4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Materials/CSR_CaseBack.mat
+  uploadId: 1063712

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6925f269bd006c743a139a18c452e0ae
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Ordering/CSR_CashTray.prefab
+  uploadId: 1063712

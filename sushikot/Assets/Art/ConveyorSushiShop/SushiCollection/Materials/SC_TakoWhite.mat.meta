@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8e2d5d280d94503439c0a622ced72fb2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/SushiCollection/Materials/SC_TakoWhite.mat
+  uploadId: 1063712

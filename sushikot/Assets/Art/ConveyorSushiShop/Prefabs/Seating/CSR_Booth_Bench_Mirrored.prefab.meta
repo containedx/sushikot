@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d6899784b9c923a45b31f949c234e70f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Seating/CSR_Booth_Bench_Mirrored.prefab
+  uploadId: 1063712

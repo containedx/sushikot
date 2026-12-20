@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b14c768d94fd8ce44a6b8beef7cece40
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Storage/CSR_Stock_Bottle_Soy.prefab
+  uploadId: 1063712

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4fc4eb490afd6544d8ab4ea32b1d1020
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Kitchen/CSR_Kitchen_SoupWarmer_Empty.prefab
+  uploadId: 1063712

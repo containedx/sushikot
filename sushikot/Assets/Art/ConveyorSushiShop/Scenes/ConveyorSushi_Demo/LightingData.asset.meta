@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: bbf5ab5c818d0cd4f9ca47f4d3155e08
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 112000000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Scenes/ConveyorSushi_Demo/LightingData.asset
+  uploadId: 1063712

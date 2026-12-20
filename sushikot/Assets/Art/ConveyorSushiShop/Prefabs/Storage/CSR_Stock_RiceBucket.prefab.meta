@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7374bdd4a5bb76944a92871fb595cc9c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Storage/CSR_Stock_RiceBucket.prefab
+  uploadId: 1063712

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 0a2d6a15d87bd464e8776341de7177da
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Shaders/CSR_Glass.shader
+  uploadId: 1063712

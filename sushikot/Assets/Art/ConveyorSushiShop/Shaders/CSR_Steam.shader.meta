@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 7757362eb97d0bf44a43d0dd5828d071
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Shaders/CSR_Steam.shader
+  uploadId: 1063712

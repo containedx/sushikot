@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 972bb6ed4f273954792a5420c3ecf88c
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Shaders/CSR_Common.cginc
+  uploadId: 1063712

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ebb22b54c22232148bfe662f844e1cb5
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Kitchen/CSR_Kitchen_WallShelf.prefab
+  uploadId: 1063712

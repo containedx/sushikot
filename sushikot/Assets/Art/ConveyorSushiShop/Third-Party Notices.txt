@@ -1,0 +1,167 @@
+Third-Party Notices - Conveyor Sushi Restaurant v1.1.0 (BluePudding)
+============================================================
+
+This package includes or was made with the following third-party components.
+All of them allow commercial use and redistribution as part of this package.
+
+1. Textures (CC0 1.0 Universal / Public Domain Dedication)
+------------------------------------------------------------
+Some PNG textures in Textures/ were made from these source textures (resized, recoloured and repacked
+into albedo / normal / metallic-smoothness maps). CC0 needs no attribution; they are listed for transparency.
+
+Poly Haven (https://polyhaven.com) - license: CC0 1.0, https://polyhaven.com/license
+  - Oak Veneer 03: https://polyhaven.com/a/oak_veneer_03  (used for Honoki_albedo/_normal/_ms.png)
+  - Oak Veneer 03: https://polyhaven.com/a/oak_veneer_03  (used for PlaqueWood_albedo/_normal/_ms.png)
+  - Oak Veneer 03: https://polyhaven.com/a/oak_veneer_03  (used for ShamojiWood_albedo/_normal/_ms.png)
+  - Asphalt 01: https://polyhaven.com/a/asphalt_01  (used for asphalt_albedo/_normal/_ms.png)
+  - Oak Veneer 02: https://polyhaven.com/a/oak_veneer_02  (used for booth_wood_albedo/_normal/_ms.png)
+  - Granite Tile: https://polyhaven.com/a/granite_tile  (used for concrete_albedo/_normal/_ms.png)
+  - Black Walnut Veneer 02: https://polyhaven.com/a/black_walnut_veneer_02  (used for dark_wood_albedo/_normal/_ms.png)
+  - Rectangular Facade Tiles: https://polyhaven.com/a/rectangular_facade_tiles  (used for facade_tiles_albedo/_normal/_ms.png)
+  - Oak Veneer 03: https://polyhaven.com/a/oak_veneer_03  (used for hinoki_albedo/_normal/_ms.png)
+  - Rubber Tiles: https://polyhaven.com/a/rubber_tiles  (used for rubber_albedo/_normal/_ms.png)
+  - tatami_mat: https://polyhaven.com/a/tatami_mat  (used for tatami_albedo/_normal/_ms.png)
+  - Laminate Floor 02: https://polyhaven.com/a/laminate_floor_02  (used for wood_floor_albedo/_normal/_ms.png)
+
+ambientCG (https://ambientcg.com) - license: CC0 1.0, https://docs.ambientcg.com/license/
+  - Plastic 013 A: https://ambientcg.com/view?id=Plastic013A  (used for ApplianceWhite_albedo/_normal/_ms.png)
+  - Plastic 013 A: https://ambientcg.com/view?id=Plastic013A  (used for ExpressBlue_albedo/_normal/_ms.png)
+  - Plastic 013 A: https://ambientcg.com/view?id=Plastic013A  (used for KioskWhite_albedo/_normal/_ms.png)
+  - Plastic 018 A: https://ambientcg.com/view?id=Plastic018A  (used for PanelGrey_albedo/_normal/_ms.png)
+  - Plastic 011: https://ambientcg.com/view?id=Plastic011  (used for RegisterBody_albedo/_normal/_ms.png)
+  - Fabric 019: https://ambientcg.com/view?id=Fabric019  (used for Towel_albedo/_normal/_ms.png)
+  - Plastic 013 A: https://ambientcg.com/view?id=Plastic013A  (used for TrainWhite_albedo/_normal/_ms.png)
+  - Plastic 013 A: https://ambientcg.com/view?id=Plastic013A  (used for TrayBlue_albedo/_normal/_ms.png)
+  - Plastic 013 A: https://ambientcg.com/view?id=Plastic013A  (used for TrayWhite_albedo/_normal/_ms.png)
+  - Metal 061 A: https://ambientcg.com/view?id=Metal061A  (used for alu_albedo/_normal/_ms.png)
+  - Metal 030: https://ambientcg.com/view?id=Metal030  (used for alu_dark_albedo/_normal/_ms.png)
+  - Plastic 011: https://ambientcg.com/view?id=Plastic011  (used for belt_albedo/_normal/_ms.png)
+  - Cardboard 002: https://ambientcg.com/view?id=Cardboard002  (used for cardboard_albedo/_normal/_ms.png)
+  - Carpet 004: https://ambientcg.com/view?id=Carpet004  (used for carpet_dark_albedo/_normal/_ms.png)
+  - Wood 049: https://ambientcg.com/view?id=Wood049  (used for cedar_albedo/_normal/_ms.png)
+  - Metal 050 A: https://ambientcg.com/view?id=Metal050A  (used for chrome_albedo/_normal/_ms.png)
+  - Painted Plaster 017: https://ambientcg.com/view?id=PaintedPlaster017  (used for clay_plaster_albedo/_normal/_ms.png)
+  - Plastic 013 A: https://ambientcg.com/view?id=Plastic013A  (used for fin_abs_albedo/_normal/_ms.png)
+  - Plastic 012 A: https://ambientcg.com/view?id=Plastic012A  (used for fin_black_albedo/_normal/_ms.png)
+  - Fabric 019: https://ambientcg.com/view?id=Fabric019  (used for fin_fabric_albedo/_normal/_ms.png)
+  - Paper 001: https://ambientcg.com/view?id=Paper001  (used for fin_paper_albedo/_normal/_ms.png)
+  - Porcelain 001: https://ambientcg.com/view?id=Porcelain001  (used for fin_porcelain_albedo/_normal/_ms.png)
+  - Plastic 011: https://ambientcg.com/view?id=Plastic011  (used for fin_powder_albedo/_normal/_ms.png)
+  - Plastic 018 A: https://ambientcg.com/view?id=Plastic018A  (used for fin_pp_albedo/_normal/_ms.png)
+  - Rubber 004: https://ambientcg.com/view?id=Rubber004  (used for fin_rubber_albedo/_normal/_ms.png)
+  - Leather 037: https://ambientcg.com/view?id=Leather037  (used for fin_vinyl_albedo/_normal/_ms.png)
+  - Metal 003: https://ambientcg.com/view?id=Metal003  (used for galvanized_albedo/_normal/_ms.png)
+  - Tiles 040: https://ambientcg.com/view?id=Tiles040  (used for kitchen_floor_albedo/_normal/_ms.png)
+  - Wood 051: https://ambientcg.com/view?id=Wood051  (used for lacquer_albedo/_normal/_ms.png)
+  - Fabric 023: https://ambientcg.com/view?id=Fabric023  (used for noren_albedo/_normal/_ms.png)
+  - Plastic 013 A: https://ambientcg.com/view?id=Plastic013A  (used for paint_white_albedo/_normal/_ms.png)
+  - Paving Stones 081: https://ambientcg.com/view?id=PavingStones081  (used for paving_albedo/_normal/_ms.png)
+  - Painted Plaster 017: https://ambientcg.com/view?id=PaintedPlaster017  (used for plaster_white_albedo/_normal/_ms.png)
+  - Concrete 006: https://ambientcg.com/view?id=Concrete006  (used for shop_floor_albedo/_normal/_ms.png)
+  - Carpet 012: https://ambientcg.com/view?id=Carpet012  (used for staff_floor_albedo/_normal/_ms.png)
+  - Metal 009: https://ambientcg.com/view?id=Metal009  (used for steel_albedo/_normal/_ms.png)
+  - Metal 009: https://ambientcg.com/view?id=Metal009  (used for steel_dark_albedo/_normal/_ms.png)
+  - Metal 011: https://ambientcg.com/view?id=Metal011  (used for steel_work_albedo/_normal/_ms.png)
+  - Leather 037: https://ambientcg.com/view?id=Leather037  (used for vinyl_brown_albedo/_normal/_ms.png)
+  - Tiles 107: https://ambientcg.com/view?id=Tiles107  (used for wall_tiles_albedo/_normal/_ms.png)
+  - Wicker 003: https://ambientcg.com/view?id=Wicker003  (used for wicker_albedo/_normal/_ms.png)
+
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+2. Fonts
+------------------------------------------------------------
+These fonts were used to render the printed graphics (signs, labels, menus) baked into the textures,
+for example Textures/print_atlas.png. The font files themselves are NOT included in this package.
+
+  - Yuji Syuku Regular (YujiSyuku-Regular.ttf) - SIL Open Font License 1.1
+    Copyright 2021 The Yuji Project Authors (https://github.com/Kinutafontfactory/Yuji)
+  - Rounded Mplus 1c Bold (MPLUSRounded1c-Bold.ttf) - SIL Open Font License 1.1
+    Copyright 2021 The M+ FONTS Project Authors (https://github.com/coz-m/MPLUS_FONTS)
+
+SIL Open Font License, Version 1.1 (full text; also at https://openfontlicense.org)
+------------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.

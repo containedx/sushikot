@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b083def6f4228de47b692220680a5f7c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Storage/CSR_FishBox_Stocked.prefab
+  uploadId: 1063712

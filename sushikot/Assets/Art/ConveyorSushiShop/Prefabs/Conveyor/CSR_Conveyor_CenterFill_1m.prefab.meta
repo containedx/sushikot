@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8b9700af6cd37674dabccec674254c51
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Conveyor/CSR_Conveyor_CenterFill_1m.prefab
+  uploadId: 1063712

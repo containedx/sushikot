@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c0687b4dc8bc87a4e95ab192df89a53c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Materials/CSR_PipeInsulation.mat
+  uploadId: 1063712

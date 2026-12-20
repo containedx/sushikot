@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 7354cf8d1a3b9ea40a5e82d51c179159
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Scripts/CSR_AutoDoor.cs
+  uploadId: 1063712

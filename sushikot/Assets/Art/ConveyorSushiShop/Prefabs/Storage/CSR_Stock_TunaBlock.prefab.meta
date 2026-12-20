@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8ea797150a3a6824fb2032c7e0b4e638
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Storage/CSR_Stock_TunaBlock.prefab
+  uploadId: 1063712

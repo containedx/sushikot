@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c264f47f5ebb36741aa250602149eb98
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Materials/CSR_PrintAtlasGlow.mat
+  uploadId: 1063712

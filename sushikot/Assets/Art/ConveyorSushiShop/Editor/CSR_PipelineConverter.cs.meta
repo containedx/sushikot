@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 084acddb1e1fb6e4eb62482eff9b409d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Editor/CSR_PipelineConverter.cs
+  uploadId: 1063712

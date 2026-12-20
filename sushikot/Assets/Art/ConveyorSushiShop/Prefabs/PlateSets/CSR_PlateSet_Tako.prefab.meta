@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 18935f65cb483424d843b9f8324ba769
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/PlateSets/CSR_PlateSet_Tako.prefab
+  uploadId: 1063712

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 078ca1fc6b52aa1409c130f6c90970a7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Materials/CSR_PlateColor_Yellow.mat
+  uploadId: 1063712

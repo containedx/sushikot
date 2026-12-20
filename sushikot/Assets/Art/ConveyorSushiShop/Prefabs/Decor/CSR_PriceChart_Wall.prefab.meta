@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3121e1dc5ebad064ca77a78101b6c41f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Decor/CSR_PriceChart_Wall.prefab
+  uploadId: 1063712

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5d99f9ce970ae9a45b4fe8e1c5ec7970
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Textures/HD/TakeoutCase.json
+  uploadId: 1063712

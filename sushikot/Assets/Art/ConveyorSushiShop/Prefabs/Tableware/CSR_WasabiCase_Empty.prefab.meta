@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e1d1dd61ab895114581d65ac138d2cca
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Tableware/CSR_WasabiCase_Empty.prefab
+  uploadId: 1063712

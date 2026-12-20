@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1d42dcd5630b1f04ebe409ef457d9a6a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Plates/CSR_Plate_Stack_Mixed.prefab
+  uploadId: 1063712

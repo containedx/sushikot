@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 44a128c815cd4c34baa35e33648a1547
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Kitchen/CSR_Kitchen_SushiStation_1m_Stocked.prefab
+  uploadId: 1063712

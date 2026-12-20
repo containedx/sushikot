@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 08e45e770ae1ebb4ba8f9e4f6f3fcafd
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Seating/CSR_Booth_Table.prefab
+  uploadId: 1063712

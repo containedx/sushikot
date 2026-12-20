@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: cca442ef7544df44aa499d7ff9d966ed
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Ordering/CSR_CardReader.prefab
+  uploadId: 1063712

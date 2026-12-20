@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 03c217a27e5b2734a88d01aed7017902
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Kitchen/CSR_Kitchen_Fryer_Empty.prefab
+  uploadId: 1063712

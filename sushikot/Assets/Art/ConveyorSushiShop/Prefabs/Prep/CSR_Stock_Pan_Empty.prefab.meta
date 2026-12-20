@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 05adfeebbd4aa8940b5102ad8bb158e9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/Prep/CSR_Stock_Pan_Empty.prefab
+  uploadId: 1063712

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 75b033ec074aaa444a2f88d10e164900
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Prefabs/PlateSets/CSR_PlateSet_Tekka.prefab
+  uploadId: 1063712

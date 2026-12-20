@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 09e4fc95a796e3b45bcd3e273f5c429a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 426404
+  packageName: Conveyor Sushi Restaurant - Simulator Ready
+  packageVersion: 1.1.0
+  assetPath: Assets/ConveyorSushiShop/Materials/CSR_SalmonSkinTex.mat
+  uploadId: 1063712
