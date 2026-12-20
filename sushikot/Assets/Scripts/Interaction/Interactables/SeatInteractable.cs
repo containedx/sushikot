@@ -12,6 +12,9 @@ namespace Sushikot.Interaction.Interactables
     {
         public string Prompt => "SIT";
 
+        public bool CanInteract(GameObject interactor) =>
+            interactor.TryGetComponent(out PlayerSeating seating) && !seating.IsSeated;
+
         public void Interact(GameObject interactor)
         {
             if (interactor.TryGetComponent(out PlayerSeating seating))

@@ -49,7 +49,10 @@ namespace Sushikot.Interaction
             bool hit = Physics.Raycast(viewPoint.position, viewPoint.forward, out RaycastHit hitInfo,
                 reach, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Collide);
 
-            return hit ? hitInfo.collider.GetComponentInParent<IInteractable>() : null;
+            if (!hit) return null;
+
+            IInteractable target = hitInfo.collider.GetComponentInParent<IInteractable>();
+            return target != null && target.CanInteract(gameObject) ? target : null;
         }
     }
 }

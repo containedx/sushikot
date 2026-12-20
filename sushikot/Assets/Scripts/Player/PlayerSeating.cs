@@ -1,4 +1,3 @@
-using Sushikot.Interaction;
 using Sushikot.UI;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -11,7 +10,6 @@ namespace Sushikot.Player
     /// </summary>
     [RequireComponent(typeof(CharacterController))]
     [RequireComponent(typeof(PlayerMovement))]
-    [RequireComponent(typeof(PlayerInteractor))]
     public class PlayerSeating : MonoBehaviour
     {
         [SerializeField] private Transform cameraPivot;
@@ -19,7 +17,6 @@ namespace Sushikot.Player
 
         private CharacterController controller;
         private PlayerMovement movement;
-        private PlayerInteractor interactor;
         private InputAction exitAction;
         private string exitKey;
         private Vector3 standPosition;
@@ -30,10 +27,13 @@ namespace Sushikot.Player
         {
             controller = GetComponent<CharacterController>();
             movement = GetComponent<PlayerMovement>();
-            interactor = GetComponent<PlayerInteractor>();
             exitAction = InputSystem.actions.FindAction("Player/Exit", throwIfNotFound: true);
             exitKey = exitAction.GetBindingDisplayString().ToUpperInvariant();
         }
+
+        // Disabled while another mode (e.g. ordering) takes over: no standing up, no hint.
+        private void OnEnable() => RefreshExitHint();
+        private void OnDisable() => RefreshExitHint();
 
         private void Update()
         {
@@ -65,9 +65,14 @@ namespace Sushikot.Player
             IsSeated = seated;
             controller.enabled = !seated;   // so the controller does not fight the teleport
             movement.CanWalk = !seated;
-            interactor.enabled = !seated;
+            RefreshExitHint();
+        }
 
-            if (seated) exitHint.Show($"[{exitKey}] STAND UP");
+        private void RefreshExitHint()
+        {
+            if (exitHint == null) return;
+
+            if (IsSeated && enabled) exitHint.Show($"[{exitKey}] STAND UP");
             else exitHint.Hide();
         }
     }

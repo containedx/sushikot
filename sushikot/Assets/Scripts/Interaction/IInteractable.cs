@@ -8,6 +8,9 @@ namespace Sushikot.Interaction
         /// <summary>Short action name shown on screen, e.g. "SIT".</summary>
         string Prompt { get; }
 
+        /// <summary>Whether this can be used by the interactor right now (e.g. ordering only while seated).</summary>
+        bool CanInteract(GameObject interactor);
+
         void Interact(GameObject interactor);
     }
 }
