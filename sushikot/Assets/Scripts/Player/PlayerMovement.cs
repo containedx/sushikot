@@ -30,6 +30,9 @@ namespace Sushikot.Player
         private float verticalVelocity;
         private float pitch;
 
+        /// <summary>When false the player can only look around (e.g. while seated).</summary>
+        public bool CanWalk { get; set; } = true;
+
         private void Awake()
         {
             controller = GetComponent<CharacterController>();
@@ -52,7 +55,7 @@ namespace Sushikot.Player
         private void Update()
         {
             Look();
-            Walk();
+            if (CanWalk) Walk();
         }
 
         private void Look()
